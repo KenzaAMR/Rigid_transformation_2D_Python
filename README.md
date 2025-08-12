@@ -7,7 +7,7 @@ Import rigid_transformation from rigid_transformation_2D.py
 Check the exemple file
 
 ## Dependencies ##
-Numpy matplotlip scipy
+Numpy matplotlib scipy
 
 ## Author ##
 KenzaAmr
